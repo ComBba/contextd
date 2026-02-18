@@ -1,5 +1,9 @@
 # contextd
 
+[![Release](https://img.shields.io/github/v/release/ComBba/contextd?style=flat-square)](https://github.com/ComBba/contextd/releases)
+[![License](https://img.shields.io/github/license/ComBba/contextd?style=flat-square)](LICENSE)
+[![Rust](https://img.shields.io/badge/rust-1.70%2B-orange?style=flat-square&logo=rust)](https://www.rust-lang.org)
+
 > **AI Development Context Manager** — Never lose your context when switching projects.
 
 I switch between [Vibelingo](https://github.com/ComBba/vibelern-app) and OpenClaw workspace dozens of times a day. Each time, Claude Code loses the full context, and I spend 5-10 minutes re-explaining the project structure, current tasks, and recent decisions.

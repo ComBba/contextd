@@ -1,0 +1,26 @@
+[package]
+name = "contextd"
+version = "0.1.0"
+edition = "2021"
+authors = ["centismolt <centismolt@gmail.com>"]
+description = "AI Development Context Manager for Claude Code"
+license = "MIT"
+repository = "https://github.com/ComBba/contextd"
+keywords = ["claude", "ai", "context", "developer-tools", "productivity"]
+categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "contextd"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+anyhow = "1.0"
+dirs = "5.0"
+colored = "2.1"
+walkdir = "2.5"
+
+[dev-dependencies]
+tempfile = "3.10"
